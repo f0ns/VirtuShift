@@ -2,6 +2,11 @@
 
 New versions are added at the top. Download the newest from the [Releases](../../releases) page.
 
+## v1.0.2 – 2026-12-27
+
+- Automatic trainer choice over Bluetooth no longer connects to power meters or foot pods (such as Stryd) while your trainer is asleep.
+- Gear numbers also show with Zwift's 35/48 chainring, 10-33 cassette gear range. With other gear ranges the window shows the gear ratio, now labelled as a ratio.
+
 ## v1.0.1 – 2026-12-10
 
 - Supporter licenses are on sale: **Get license** opens the checkout (€19.99 or $19.99, VAT included; card, Apple Pay, Google Pay or your bank app). Refund within 30 days if you're not happy.
