@@ -2,6 +2,10 @@
 
 New versions are added at the top. Download the newest from the [Releases](../../releases) page.
 
+## v1.0.4 – 2026-12-28
+
+- More reliable trainer response times in the log.
+
 ## v1.0.3 – 2026-12-27
 
 - The log now follows your trainer every second after a shift, to find out why shifts can feel slow on some setups. If shifting feels slow, please send your log.
